@@ -1,30 +1,19 @@
 
-# Hi, I'm Sadra Soleimani
+# Hi, I'm Sadra
 
-## About Me
-
-I am an aspiring Computer Engineering student
-with a background in Mathematics and Physics.
-
-I am interested in programming, problem-solving,
-and understanding how computer systems work.
+I am an aspiring Computer Engineering student with a background in Mathematics and Physics. I am interested in programming, problem-solving, and understanding how computer systems work.
 
 ## Currently Learning
-
 - Python
 - HTML
 - CSS
 
-## My Learning Journey
-
-I am currently developing my programming skills
-through beginner exercises and small practical projects.
-
-My GitHub repositories document my learning
-process and the concepts I explore along the way.
+## Beginner Projects
+- [Python Sorting Practice](https://github.com/sadraSLM/python-sorting-practice) — sorting a list of records with a custom key function.
+- [Carpet Collection (HTML & CSS)](https://github.com/sadraSLM/html-css-product-catalogue) — a small static catalogue page. [Live Page](https://sadraslm.github.io/html-css-product-catalogue/)
 
 ## My Goal
 
-My goal is to build a strong foundation in
-Computer Engineering and learn how to develop
-useful software solutions.
+To build a strong foundation in Computer Engineering and learn to develop useful software, for example digital tools for small businesses like my family's carpet workshop.
+
+These are beginner exercises that document my learning process.
